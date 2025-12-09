@@ -38,11 +38,11 @@ class User extends Authenticatable
      *
      * @return array<string, string>
      */
-    protected function casts(): array
+    protected function casts(): array//this function is used to cast the data type of the attribute
     {
         return [
-            'email_verified_at' => 'datetime',
-            'password' => 'hashed',
+            'email_verified_at' => 'datetime',//it will cast the email_verified_at attribute from string to datetime obj
+            'password' => 'hashed',//it will hash the password attribute automatically when we set the password for the purpose of security and we don't have to hash it manually
         ];
     }
 }

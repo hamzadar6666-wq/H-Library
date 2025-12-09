@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('books', function (Blueprint $table) {
             $table->char('ISBN', 13)->primary();
             $table->string('title', 50);
-            $table->decimal('price', 4, 2);
+            $table->decimal('price', 4, 2);//* 4 digits {including} 2 decimal places ->0-99.99 */
             $table->decimal('mortgage', 5, 2);
             $table->date('authorship_date')->nullable();
             $table->foreignId('category_id'); //* create a  col of a foreign key and the relation 
